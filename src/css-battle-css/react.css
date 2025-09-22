@@ -1,0 +1,27 @@
+.react-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 400px;
+  height: 300px;
+}
+.i {
+  border-radius: 50%;
+  background: #0d1335;
+}
+.e {
+  position: absolute;
+  border-radius: 80%;
+  border: solid 10px var(--r);
+  &.o {
+    --r: #0d1335;
+  }
+  &.t {
+    --r: #0d1335;
+    rotate: -60deg;
+  }
+  &.h {
+    --r: #0d1335;
+    rotate: 60deg;
+  }
+}

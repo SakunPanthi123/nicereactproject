@@ -1,0 +1,70 @@
+@import "./App.css";
+@import "rsuite/dist/rsuite-no-reset.min.css";
+
+/* CSS battle imports */
+@import "./css-battle-css/react.css";
+
+#root {
+  display: relative;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.main-page {
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+}
+
+body {
+  height: 100vh;
+}
+
+@keyframes fadeInSecond {
+  0% {
+    opacity: 0;
+  }
+  90% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 100;
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    scale: 5;
+    opacity: 0;
+    color: transparent;
+  }
+  10% {
+    opacity: 1;
+    color: blue;
+  }
+  20% {
+    opacity: 0;
+    color: transparent;
+  }
+  30% {
+    opacity: 1;
+    color: green;
+  }
+  40% {
+    opacity: 0;
+    color: transparent;
+  }
+  50% {
+    opacity: 1;
+    color: pink;
+  }
+  60% {
+    opacity: 0;
+    color: transparent;
+  }
+  100% {
+    scale: 1;
+    opacity: 1;
+    color: orange;
+  }
+}
